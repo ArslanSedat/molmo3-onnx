@@ -40,10 +40,8 @@ exclude = ["molmo3_hf"]
 skip-magic-trailing-comma = true
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP"]
-
-[tool.ruff.lint.isort]
-force-single-line = true
+select = ["E", "F", "UP"]
+ignore = ["E501"]
 
 [tool.ty]
 src.exclude = ["molmo3_hf"]
